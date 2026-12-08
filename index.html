@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0720">
+<meta name="robots" content="noindex,nofollow">
+<title>For Ishika ♡</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🌸</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Phase 1: the garden -->
+<main id="garden">
+  <div class="garden-bg" aria-hidden="true"></div>
+  <div class="garden-veil" aria-hidden="true"></div>
+  <canvas id="flowers" aria-label="An animated lily and a blue lotus. Tap the water, drag to turn the lotus, double tap to bloom again."></canvas>
+  <div class="petals" data-count="9" aria-hidden="true"></div>
+  <section class="intro">
+    <h1>ISHIKA <span class="heart">&#9825;&#xFE0E;</span></h1>
+    <p class="hey">Hey Ishika, I made something special for you...</p>
+    <p class="sub">A little garden, just for you &#9825;&#xFE0E;</p>
+    <button id="open" type="button">Open Your Surprise &#10023;</button>
+  </section>
+  <p class="hint">tap the water · drag the lotus · double tap to bloom again</p>
+</main>
+
+<!-- Phase 2: the bouquet and the letter -->
+<main id="surprise" hidden>
+  <div class="petals" data-count="10" aria-hidden="true"></div>
+  <h2 tabindex="-1">A Little Something For You, ISHIKA 🌷</h2>
+  <figure class="bouquet">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="float"><img src="images/bouquet.webp" width="619" height="994" alt="A bouquet of sunflowers, roses, lilies and lavender, wrapped in brown paper with a dark ribbon"></div>
+  </figure>
+  <p class="scroll-cue">there's a letter for you &#8595;</p>
+
+  <article class="letter" id="letter">
+    <svg class="sprig top" viewBox="0 0 120 120" aria-hidden="true"></svg>
+    <p>Dear Ishika,</p>
+    <p>I know how much you love flowers, and I wanted to create a little surprise just for you.</p>
+    <p>If happiness could be wrapped into a bouquet, I think it would look something like this.</p>
+    <p>Each flower here is a tiny reminder that you deserve beautiful things, peaceful days, endless happiness, and countless reasons to smile.</p>
+    <p>Even though this bouquet is digital, the thought behind it is real.</p>
+    <p>I hope this little surprise makes your day a little more beautiful.</p>
+    <p>Stay happy, keep blooming, and never stop being you.</p>
+    <p class="sign">With lots of love and bestie appreciation &#9825;&#xFE0E;</p>
+    <svg class="sprig bottom" viewBox="0 0 120 120" aria-hidden="true"></svg>
+  </article>
+</main>
+
+<div id="veil" aria-hidden="true"></div>
+
+<!-- Music: lives outside both phases, so the song never restarts -->
+<div class="player" id="player">
+  <button id="play" type="button" aria-label="Play music">
+    <svg viewBox="0 0 24 24" class="i-play"><path d="M8 5v14l11-7z"/></svg>
+    <svg viewBox="0 0 24 24" class="i-pause"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+  </button>
+  <div class="track">
+    <span class="name">song1 <i class="bars" aria-hidden="true"><b></b><b></b><b></b></i></span>
+    <input id="volume" type="range" min="0" max="1" step="0.05" value="0.7" aria-label="Music volume">
+  </div>
+</div>
+<audio id="song" src="audio/song1.mp3" loop preload="auto"></audio>
+
+<script src="animations/lily.js"></script>
+<script src="animations/blue-lotus.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
